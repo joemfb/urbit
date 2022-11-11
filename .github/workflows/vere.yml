@@ -50,6 +50,7 @@ jobs:
         include:
           - { os: ubuntu-latest, type: linux }
           - { os: macos-latest,  type: macos }
+          - { os: buildjet-4vcpu-ubuntu-2204-arm, type: linux }
 
     runs-on: ${{ matrix.os }}
 
