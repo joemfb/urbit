@@ -48,8 +48,8 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - { os: ubuntu-latest }
-          - { os: macos-latest }
+          - { os: ubuntu-latest, type: linux }
+          - { os: macos-latest,  type: macos }
 
     runs-on: ${{ matrix.os }}
 
